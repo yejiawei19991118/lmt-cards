@@ -1,63 +1,63 @@
 {
   "ver": 2,
-  "updated": "2026-12-08T07:01:27+08:00",
-  "rev": "2be660010e22ca39",
+  "updated": "2026-12-08T07:05:30+08:00",
+  "rev": "ac737b8af6cd4fd8",
   "cards": [
     {
       "card": "JYEB-9339-4V2R-S4GG-2JVJ",
       "mc": "8TBZ-R6T3-6KF7-BS1K",
       "note": "菜头",
-      "exp": "2026-11-15"
+      "exp": "2027-11-15"
     },
     {
       "card": "SK1S-MQHJ-W56B-9CAQ-ACGV",
       "mc": "9HZP-QTDC-FZ7H-Y0GG",
       "note": "苹果",
-      "exp": "2026-11-16"
+      "exp": "2027-11-16"
     },
     {
       "card": "VRBZ-WTNF-GBAW-VY3A-CC7A",
       "mc": "AYM5-GXX7-W3B8-F2HC",
       "note": "",
-      "exp": ""
+      "exp": "2027-12-08"
     },
     {
       "card": "27BQ-90Q1-0SP2-8QM7-VRCZ",
       "mc": "QQEK-TXJ0-3VCP-28XM",
       "note": "电脑浏览器",
-      "exp": ""
+      "exp": "2027-12-08"
     },
     {
       "card": "DFV7-54ZB-25TD-HCY4-R1QH",
       "mc": "S972-TX23-FBCM-6KNS",
       "note": "电脑",
-      "exp": "2026-11-16"
+      "exp": "2027-11-16"
     },
     {
       "card": "ZDWG-JQ39-EBYW-7CGY-DT33",
       "mc": "SX3F-Y8ER-REAE-JG7Z",
       "note": "林",
-      "exp": "2026-10-19"
+      "exp": "2027-10-19"
     },
     {
       "card": "52VG-Y0B1-HKQT-87T1-XB6T",
       "mc": "XSXK-8D33-0279-0EKP",
       "note": "菜头安卓",
-      "exp": ""
+      "exp": "2027-12-08"
     },
     {
       "card": "D167-ERTS-XN23-SR97-CGTP",
       "mc": "YERG-Y6XK-TJAV-9VHT",
       "note": "人群捉取",
-      "exp": ""
+      "exp": "2027-12-08"
     },
     {
       "card": "ZQ5B-TCD3-7VNF-NFFJ-BS6A",
       "mc": "ZSY5-TQ3Z-889V-TCBT",
       "note": "x300uxmt",
-      "exp": ""
+      "exp": "2027-12-08"
     }
   ],
   "revoked": [],
-  "sig2": "KSGSYMMQQH3DY8SADM724MWBTAQSJPXJG511KGHMCA92EFS32FBEBBGYM0FM5WP72G0BD9DX12C012GS99EZKH0CMHW6BMRCGTP1000"
+  "sig2": "76QNSHZZHJ6GGM561YF3A7C50FBE08R6TM08QR4F525GJPM4D27BEY5S44QP9E1TVNP0BNQXRNCMBZ43CZZNGB7Y3G94J277GC2283G"
 }
