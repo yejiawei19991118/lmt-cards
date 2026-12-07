@@ -1,7 +1,7 @@
 {
   "ver": 2,
-  "updated": "2026-11-10T00:38:46+08:00",
-  "rev": "05918af7a74b4479",
+  "updated": "2026-12-08T07:01:27+08:00",
+  "rev": "2be660010e22ca39",
   "cards": [
     {
       "card": "JYEB-9339-4V2R-S4GG-2JVJ",
@@ -14,6 +14,12 @@
       "mc": "9HZP-QTDC-FZ7H-Y0GG",
       "note": "苹果",
       "exp": "2026-11-16"
+    },
+    {
+      "card": "VRBZ-WTNF-GBAW-VY3A-CC7A",
+      "mc": "AYM5-GXX7-W3B8-F2HC",
+      "note": "",
+      "exp": ""
     },
     {
       "card": "27BQ-90Q1-0SP2-8QM7-VRCZ",
@@ -53,5 +59,5 @@
     }
   ],
   "revoked": [],
-  "sig2": "EXPPACHD7C8V1FJY1YPWM3MM2CPFF17TK2GCQPSFND55SVB1WPQJRPQEE8TPD4KXZCWTY363QDJ6K4SRKBXKAETNHR3PKZY6ZX8GG28"
+  "sig2": "KSGSYMMQQH3DY8SADM724MWBTAQSJPXJG511KGHMCA92EFS32FBEBBGYM0FM5WP72G0BD9DX12C012GS99EZKH0CMHW6BMRCGTP1000"
 }
