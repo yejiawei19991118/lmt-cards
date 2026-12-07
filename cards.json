@@ -1,7 +1,7 @@
 {
   "ver": 2,
-  "updated": "2026-12-08T07:06:33+08:00",
-  "rev": "47c255781f660bbc",
+  "updated": "2026-12-08T07:12:32+08:00",
+  "rev": "3db8d33c1ba539b8",
   "cards": [
     {
       "card": "JYEB-9339-4V2R-S4GG-2JVJ",
@@ -46,6 +46,12 @@
       "exp": "2027-12-08"
     },
     {
+      "card": "C1PW-222P-Q5CN-VV0X-27AW",
+      "mc": "YCZB-FZ83-WDE1-MMDC",
+      "note": "",
+      "exp": ""
+    },
+    {
       "card": "D167-ERTS-XN23-SR97-CGTP",
       "mc": "YERG-Y6XK-TJAV-9VHT",
       "note": "人群捉取",
@@ -59,5 +65,5 @@
     }
   ],
   "revoked": [],
-  "sig2": "Z0DBGVZ2TCWNJBJME9P6C1SY5XKYNT7WW6G7X3ZY30MKCH0XT875QS3MTEFM3XK3Q2CYVKY1G2BKBM27X7FJ556YYP7A5SWQGW54408"
+  "sig2": "YE9N9M32EEJQ9QA0V337DQNNAEQA4J7YYVE3AKY091T1D161ZY8H2EXY7EPF4AEGRXFGNS5SK7W125XK4WR6J4HPGT5NVBNN7630M0R"
 }
